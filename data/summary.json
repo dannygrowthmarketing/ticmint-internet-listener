@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-10 03:02:57",
-  "posts_processed_total": 4362,
+  "generated_utc": "2026-12-10 22:46:04",
+  "posts_processed_total": 4408,
   "leads_total": 27,
   "leads_by_priority": {
     "Hot": 4,
@@ -9,27 +9,27 @@
   },
   "unique_prospects": 26,
   "leads_reviewed": 0,
-  "runs_logged": 142,
+  "runs_logged": 143,
   "runs_by_trigger": {
     "push": 10,
     "workflow_dispatch": 17,
-    "schedule": 115
+    "schedule": 116
   },
   "runs_by_status": {
     "ok": 1,
-    "partial": 141,
+    "partial": 142,
     "failed": 0
   },
-  "last_successful_run_utc": "2026-12-10 03:02:57",
+  "last_successful_run_utc": "2026-12-10 22:46:04",
   "last_run": {
-    "finished_utc": "2026-12-10 03:02:57",
+    "finished_utc": "2026-12-10 22:46:04",
     "trigger": "schedule",
     "status": "partial",
     "sources_ok": "hackernews mastodon",
-    "sources_failed": "reddit(16/23 ok)",
+    "sources_failed": "reddit(17/23 ok)",
     "sources_skipped": "bluesky",
-    "discovered": "149",
-    "new": "42",
+    "discovered": "140",
+    "new": "46",
     "qualified": "0",
     "source_errors": "reddit: https://www.reddit.com/search.json -> HTTP 403; pullpush: https://api.pullpush.io/reddit/search/submission/ -> HTTP 429; rss: https://www.reddit.com/search.rss -> HTTP 404"
   },
